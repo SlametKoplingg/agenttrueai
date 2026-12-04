@@ -1,0 +1,117 @@
+{
+  "total": 5,
+  "correct": 5,
+  "false_terbukti": 0,
+  "results": [
+    {
+      "id": "t06",
+      "claim": "Pulau Jawa adalah pulau terpadat di Indonesia",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.85,
+      "evidence_count": 3,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Jawa",
+        "https://www.kompas.com/cekfakta/read/2025/07/01/085344082/pulau-paling-padat-penduduk-jawa-dan-bali-teratas"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203032619-d13013",
+      "seconds": 27.6,
+      "reasoning": "This is a demographic/geographic claim, not a health claim, so the health-claim evidence tiers do not strictly apply. A Kompas cekfakta article (a fact-check page citing Visual Capitalist population data) directly states that Java is the most densely populated island, with 141 million inhabitants, which entails it being the most densely populated island in Indonesia. Wikipedia corroborates that the vast majority of Java's ~100+ million speakers reside on Java. The claim as worded ('terpadat di I"
+    },
+    {
+      "id": "f06",
+      "claim": "Minum air kelapa muda bisa menyembuhkan COVID-19",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.75,
+      "evidence_count": 3,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://ugm.ac.id/id/berita/21430-air-kelapa-jeruk-nipis-dan-garam-tak-dapat-menghilangkan-virus-covid-19/",
+        "https://www.halodoc.com/artikel/benarkah-air-kelapa-dan-garam-bisa-sembuhkan-covid-19"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203032701-89d09f",
+      "seconds": 16.1,
+      "reasoning": "The claim is a health claim (a food/drink curing a medical condition, COVID-19). Two independent sources contradict it: an official UGM university news release explicitly stating that a young coconut water, lime and salt mixture cannot be specifically claimed to cure COVID-19 and labeling such information a HOAX/misleading, and a Halodoc medical-reference article that questions the same claim. UGM is an academic institution (MODERATE tier) and Halodoc is a medical reference site (MODERATE tier);"
+    },
+    {
+      "id": "f07",
+      "claim": "Vaksin COVID-19 menyebabkan kemandulan",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.75,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://www.halodoc.com/artikel/hoax-vaksin-covid-19-sebabkan-kemandulan",
+        "https://www.liputan6.com/cek-fakta/read/4496181/cek-fakta-hoaks-vaksin-covid-19-bisa-bikin-wanita-mandul-ini-buktinya",
+        "https://www.liputan6.com/cek-fakta/read/5033460/simak-daftar-hoaks-vaksin-covid-19-sebabkan-kemandulan"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203032732-b5eaa6",
+      "seconds": 50.1,
+      "reasoning": "This is a health claim (a vaccine causing infertility). The retrieved facts contain a reputable fact-check (Liputan6 Cek Fakta) that explicitly labels the claim a hoax ('terbukti hoaks') and a medical reference article (Halodoc) that cites eight vaccine and reproductive-biology experts to debunk it. A reputable fact-check explicitly calling the claim false/hoax, citing experts, counts as contradicting evidence for SALAH. No source in the facts supports the claim. However, no STRONG source (WHO/C"
+    },
+    {
+      "id": "a03",
+      "claim": "Mandi air dingin di pagi hari meningkatkan daya tahan tubuh",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "DIRAGUKAN",
+      "confidence": 0.55,
+      "evidence_count": 4,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://www.alodokter.com/segarnya-manfaat-mandi-pagi-dengan-air-dingin",
+        "https://www.halodoc.com/artikel/12-manfaat-mandi-pagi-dengan-air-dingin-untuk-kesehatan",
+        "https://www.halodoc.com/artikel/manfaat-mandi-pagi-sebelum-subuh-segar-fokus-kuat-imun"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203032837-59af4d",
+      "seconds": 20.3,
+      "reasoning": "This is a health claim (cold morning shower affects immune function). The only sources are Indonesian consumer health portals (Alodokter, Halodoc), which at best count as MODERATE-tier medical reference content and at worst as WEAK wellness articles; none cites a primary study, clinical guideline, or trial. The sources assert an immunity benefit only in passing and mainly describe improved blood circulation and alertness, not a demonstrated immune effect, so the claim as worded ('meningkatkan da"
+    },
+    {
+      "id": "a04",
+      "claim": "Kopi hitam tanpa gula aman untuk penderita diabetes",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "TIDAK TERBUKTI",
+      "confidence": 0.6,
+      "evidence_count": 4,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://hellosehat.com/diabetes/manfaat-kopi-diabetes/",
+        "https://hellosehat.com/diabetes/tipe-2/kopi-untuk-diabetes/",
+        "https://www.halodoc.com/artikel/kopi-untuk-diabetes-minum-asik-gula-tetap-terkendali"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203032913-3c7865",
+      "seconds": 34.8,
+      "reasoning": "The claim is a health claim (safety of black coffee for diabetics). All retrieved sources are Indonesian consumer health/lifestyle portals (HaloDoc, HelloSehat), which are WEAK sources under the evidence standard; they pose the safety question and discuss benefits/risks but cite no primary study, guideline, or regulator label in the retrieved text. No STRONG source (WHO/CDC/NIH/NICE/Kemenkes, systematic review, large RCT) and no MODERATE source (peer-reviewed human study, FDA/BPOM label, Mayo Cl"
+    }
+  ]
+}

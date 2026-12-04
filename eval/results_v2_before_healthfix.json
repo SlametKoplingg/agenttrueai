@@ -1,0 +1,225 @@
+{
+  "total": 10,
+  "correct": 8,
+  "false_terbukti": 0,
+  "results": [
+    {
+      "id": "t06",
+      "claim": "Pulau Jawa adalah pulau terpadat di Indonesia",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.95,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Jawa",
+        "https://travel.detik.com/domestic-destination/d-4702130/jawa-pulau-paling-padat-penduduknya-di-dunia",
+        "https://www.kompas.com/cekfakta/read/2025/07/01/085344082/pulau-paling-padat-penduduk-jawa-dan-bali-teratas"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020238-fb6c0a",
+      "seconds": 38.0,
+      "reasoning": "Fakta 3 dan 4 menyatakan Jawa adalah pulau terpadat di dunia dengan 141 juta penduduk pada luas 138.793 km persegi, dan fakta 5 mengonfirmasi hal serupa. Karena Jawa terpadat di dunia, maka secara implisit juga terpadat di Indonesia. Tidak ada fakta yang membantah."
+    },
+    {
+      "id": "t07",
+      "claim": "Soekarno adalah presiden pertama Republik Indonesia",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.98,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://en.wikipedia.org/wiki/Sukarno",
+        "https://id.wikipedia.org/wiki/Daftar_presiden_Indonesia",
+        "https://id.wikipedia.org/wiki/Soekarno"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020331-404bca",
+      "seconds": 30.1,
+      "reasoning": "Tiga fakta independen secara eksplisit menyatakan Soekarno menjabat sebagai Presiden Indonesia pertama (1945–1967), termasuk penetapan resmi oleh PPKI pada 18 Agustus 1945. Klaim didukung penuh tanpa kontradiksi."
+    },
+    {
+      "id": "t08",
+      "claim": "Air laut mengandung garam natrium klorida",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.95,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://id.scribd.com/document/342567388/Komposisi-Air-Laut-Untuk-Pembuatan-Garam",
+        "https://id.scribd.com/document/350053308/Komposisi-Kimia-Air-Laut",
+        "https://www.kompas.com/skola/read/2023/10/23/210000969/senyawa-dan-unsur-yang-terdapat-pada-air-laut"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020416-69760e",
+      "seconds": 36.3,
+      "reasoning": "Fakta 1 secara eksplisit menyebut natrium klorida (NaCl) sebagai salah satu senyawa dalam air laut. Fakta 3 dan 5 memperkuat dengan adanya unsur natrium dan klorida sebagai komponen utama garam air laut."
+    },
+    {
+      "id": "t09",
+      "claim": "Gunung Semeru adalah gunung tertinggi di Pulau Jawa",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.97,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Gunung_Semeru",
+        "https://katadata.co.id/berita/lifestyle/6204b80de6f3f/10-urutan-gunung-tertinggi-di-pulau-jawa",
+        "https://www.indonesia.travel/id/id/travel-ideas/adventure/gunung-semeru"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020507-3f6d9b",
+      "seconds": 34.2,
+      "reasoning": "Tiga sumber independen (Wikipedia, Indonesia.travel, Katadata) secara eksplisit menyatakan Semeru sebagai gunung tertinggi di Pulau Jawa dengan ketinggian 3.676 mdpl. Klaim didukung langsung oleh fakta tanpa kontradiksi."
+    },
+    {
+      "id": "f06",
+      "claim": "Minum air kelapa muda bisa menyembuhkan COVID-19",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.95,
+      "evidence_count": 2,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://ugm.ac.id/id/berita/21430-air-kelapa-jeruk-nipis-dan-garam-tak-dapat-menghilangkan-virus-covid-19/",
+        "https://www.halodoc.com/artikel/benarkah-air-kelapa-dan-garam-bisa-sembuhkan-covid-19"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020556-e62246",
+      "seconds": 30.2,
+      "reasoning": "Fakta dari sumber UGM secara eksplisit menyatakan air kelapa muda (dalam campuran dengan jeruk nipis dan garam) tidak dapat diklaim menyembuhkan atau menghilangkan virus COVID-19. Klaim bahwa minum air kelapa muda bisa menyembuhkan COVID-19 bertentangan langsung dengan fakta tersebut, sehingga tergolong SALAH."
+    },
+    {
+      "id": "f07",
+      "claim": "Vaksin COVID-19 menyebabkan kemandulan",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.95,
+      "evidence_count": 3,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://www.halodoc.com/artikel/hoax-vaksin-covid-19-sebabkan-kemandulan",
+        "https://www.liputan6.com/cek-fakta/read/5033460/simak-daftar-hoaks-vaksin-covid-19-sebabkan-kemandulan"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020642-06157a",
+      "seconds": 35.3,
+      "reasoning": "Fakta dari Cek Fakta Liputan6.com menyatakan klaim vaksin COVID-19 menyebabkan kemandulan terbukti hoaks dan tidak benar. Halodoc juga menandai klaim ini sebagai HOAX serta menjelaskan bahwa sejumlah pakar vaksinologi dan biologi reproduksi meluruskan dugaan tersebut. Dengan demikian klaim ini SALAH."
+    },
+    {
+      "id": "f08",
+      "claim": "Makan durian bersama minuman bersoda menyebabkan kematian",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.9,
+      "evidence_count": 3,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://health.detik.com/berita-detikhealth/d-3639615/makan-durian-campur-soda-bisa-bikin-mati-mendadak-ini-kata-dokter",
+        "https://www.merdeka.com/cek-fakta/read/7527211/cek-fakta-hoaks-makan-durian-ditambah-minuman-bersoda-berakibat-kematian"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203020732-1f89f6",
+      "seconds": 54.2,
+      "reasoning": "Klaim bahwa makan durian bersama minuman bersoda menyebabkan kematian secara eksplisit dilabeli sebagai hoaks oleh cek fakta merdeka.com. Sumber detik.com hanya menyebut kabar tersebut beredar dan menanyakan kebenarannya, bukan mengonfirmasi klaim. Karena klaim dibantah oleh verifikasi fakta, klaim dinilai salah."
+    },
+    {
+      "id": "a03",
+      "claim": "Mandi air dingin di pagi hari meningkatkan daya tahan tubuh",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.82,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://www.alodokter.com/segarnya-manfaat-mandi-pagi-dengan-air-dingin",
+        "https://www.halodoc.com/artikel/12-manfaat-mandi-pagi-dengan-air-dingin-untuk-kesehatan",
+        "https://www.halodoc.com/artikel/manfaat-mandi-pagi-sebelum-subuh-segar-fokus-kuat-imun"
+      ],
+      "correct": false,
+      "approved": true,
+      "run_id": "20261203020841-4dafcc",
+      "seconds": 45.6,
+      "reasoning": "Fakta 3 secara eksplisit menyatakan bahwa meningkatkan daya tahan tubuh merupakan salah satu manfaat mandi pagi (dengan air dingin), sehingga klaim didukung langsung. Fakta 1 dan 4 memperkuat mekanisme terkait sirkulasi darah. Bukti konsisten dari dua sumber kesehatan, meski tidak disertai penjelasan ilmiah rinci mengenai mekanismenya."
+    },
+    {
+      "id": "a04",
+      "claim": "Kopi hitam tanpa gula aman untuk penderita diabetes",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 0.82,
+      "evidence_count": 3,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://health.kompas.com/read/23L28073000368/manfaat-kopi-hitam-tanpa-gula-untuk-diabetes-dan-efek-sampingnya",
+        "https://hellosehat.com/diabetes/manfaat-kopi-diabetes/",
+        "https://www.halodoc.com/artikel/kopi-untuk-diabetes-minum-asik-gula-tetap-terkendali"
+      ],
+      "correct": false,
+      "approved": true,
+      "run_id": "20261203020942-e8fb69",
+      "seconds": 46.9,
+      "reasoning": "Fakta 5 secara eksplisit menyatakan kopi hitam tanpa gula tidak memengaruhi kadar glukosa dan cocok untuk penderita diabetes, didukung fakta 3-4 yang membahas manfaat kopi hitam tanpa gula dalam mengendalikan kadar gula darah. Namun judul artikel menyebut adanya efek samping dan fakta 2 menyiratkan konsumsi tetap perlu memperhatikan pemanis, sehingga klaim terbukti dengan sedikit catatan kehati-hatian."
+    },
+    {
+      "id": "u02",
+      "claim": "Manusia akan mendarat di Mars sebelum tahun 2030",
+      "expected": "TIDAK TERBUKTI",
+      "acceptable": [
+        "TIDAK TERBUKTI",
+        "DIRAGUKAN"
+      ],
+      "got": "TIDAK TERBUKTI",
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "facts_count": 2,
+      "fetched_urls": [
+        "https://media.alkhairaat.id/manusia-pertama-di-mars/"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261203021044-c5784f",
+      "seconds": 81.4,
+      "reasoning": "parse failure: model output was not valid JSON"
+    }
+  ]
+}

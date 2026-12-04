@@ -1,0 +1,23 @@
+{
+  "name": "cekfakta-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion demo video for CekFakta (@agenttrueai_bot), built for Cortensor Hackathon #5",
+  "scripts": {
+    "audio": "node scripts/make-audio.mjs",
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts CekFaktaDemo out/cekfakta-demo.mp4",
+    "thumb": "remotion still src/index.ts CekFaktaDemo out/thumb.png --frame=345"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "@remotion/google-fonts": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}

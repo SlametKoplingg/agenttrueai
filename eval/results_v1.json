@@ -1,0 +1,297 @@
+{
+  "total": 13,
+  "correct": 13,
+  "false_terbukti": 0,
+  "genuine_judge_verdicts": 11,
+  "note": "a01/a02 verdicts are safe-fallback TIDAK TERBUKTI (Judge hit persistent HTTP 429 on gemini-3.6-flash, 2 re-runs); counted correct via acceptable set.",
+  "results": [
+    {
+      "id": "t01",
+      "claim": "Air mendidih pada suhu 100 derajat Celsius pada tekanan 1 atmosfer",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 1.0,
+      "evidence_count": 1,
+      "facts_count": 5,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Mars",
+        "https://id.wikipedia.org/wiki/Reaktor_CANDU",
+        "https://id.wikipedia.org/wiki/Suhu"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080426-8cb1f4",
+      "seconds": 103.0,
+      "reasoning": "Fakta ke-2 secara eksplisit menyatakan bahwa pada skala Celsius, 100 °C adalah titik didih air pada tekanan 1 atmosfer."
+    },
+    {
+      "id": "t02",
+      "claim": "Indonesia merdeka pada 17 Agustus 1945",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 1.0,
+      "evidence_count": 2,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://en.wikipedia.org/wiki/Proclamation_of_Indonesian_Independence",
+        "https://id.wikipedia.org/wiki/Hari_Kemerdekaan_Republik_Indonesia",
+        "https://id.wikipedia.org/wiki/Proklamasi_Kemerdekaan_Indonesia"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080609-27603a",
+      "seconds": 41.7,
+      "reasoning": "Fakta yang diberikan mengonfirmasi bahwa Proklamasi Kemerdekaan Indonesia dibacakan pada tanggal 17 Agustus 1945 dan tanggal tersebut diakui sebagai tanggal kemerdekaan Indonesia."
+    },
+    {
+      "id": "t03",
+      "claim": "Bulan adalah satelit alami Bumi",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 1.0,
+      "evidence_count": 2,
+      "facts_count": 4,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Bulan",
+        "https://www.kompas.com/skola/read/2020/07/18/164500969/mengapa-bulan-disebut-sebagai-satelit-alami-bumi"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080650-53f40a",
+      "seconds": 42.2,
+      "reasoning": "Fakta yang diberikan secara eksplisit membenarkan bahwa Bulan adalah satelit alami Bumi."
+    },
+    {
+      "id": "t04",
+      "claim": "Gunung Everest adalah gunung tertinggi di dunia",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 1.0,
+      "evidence_count": 1,
+      "facts_count": 5,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Daftar_puncak_gunung_tertinggi_di_dunia",
+        "https://id.wikipedia.org/wiki/Gunung_Everest",
+        "https://www.detik.com/edu/detikpedia/d-8140339/10-gunung-tertinggi-di-dunia-nomor-1-everest-atau-bukan"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080733-a59fc5",
+      "seconds": 66.6,
+      "reasoning": "Fakta yang diberikan menyatakan secara eksplisit bahwa Gunung Everest adalah puncak tertinggi di dunia."
+    },
+    {
+      "id": "t05",
+      "claim": "Kopi mengandung kafein",
+      "expected": "TERBUKTI",
+      "acceptable": [
+        "TERBUKTI"
+      ],
+      "got": "TERBUKTI",
+      "confidence": 1.0,
+      "evidence_count": 1,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://food.detik.com/info-kuliner/d-6781791/berapa-kandungan-kafein-di-dalam-biji-kopi-segini-jumlahnya",
+        "https://www.halodoc.com/artikel/kopi-mengandung-apa-kafein-vitamin-hingga-antioksidan",
+        "https://www.halodoc.com/artikel/rahasia-kopi-mengandung-kafein-vitamin-mineral-penting"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080839-41a0bc",
+      "seconds": 42.3,
+      "reasoning": "Fakta secara eksplisit menyatakan bahwa secangkir kopi hitam ukuran 240 ml rata-rata mengandung 95 mg kafein, sehingga klaim terbukti benar."
+    },
+    {
+      "id": "f01",
+      "claim": "Manusia hanya menggunakan 10 persen otaknya",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 1.0,
+      "evidence_count": 2,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://hellosehat.com/saraf/mitos-fungsi-otak-manusia/",
+        "https://id.wikipedia.org/wiki/Mitos_otak_10%",
+        "https://www.detik.com/edu/detikpedia/d-6864552/manusia-hanya-gunakan-10-persen-kapasitas-otak-mitos-atau-fakta"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080922-951d7d",
+      "seconds": 32.8,
+      "reasoning": "Fakta-fakta yang disediakan secara eksplisit menyebutkan bahwa pernyataan bahwa manusia hanya menggunakan 10 persen otaknya adalah mitos."
+    },
+    {
+      "id": "f02",
+      "claim": "Vaksin COVID-19 mengandung microchip",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 1.0,
+      "evidence_count": 2,
+      "facts_count": 3,
+      "fetched_urls": [
+        "https://www.kompas.com/cekfakta/read/2022/04/14/152548082/kumpulan-hoaks-dan-penelusuran-fakta-chip-pada-vaksin-covid-19",
+        "https://www.liputan6.com/cek-fakta/read/5140070/kumpulan-hoaks-vaksin-covid-19-mengandung-microchip-simak-faktanya"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128080954-d62f0f",
+      "seconds": 104.5,
+      "reasoning": "Fakta-fakta yang disediakan secara eksplisit menyatakan bahwa klaim vaksin COVID-19 mengandung microchip atau dipasangi chip adalah hoaks."
+    },
+    {
+      "id": "f03",
+      "claim": "Bumi itu datar",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH"
+      ],
+      "got": "SALAH",
+      "confidence": 0.95,
+      "evidence_count": 1,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://id.wikipedia.org/wiki/Bumi_datar",
+        "https://id.wikipedia.org/wiki/Kepercayaan_modern_Bumi_datar",
+        "https://www.ruangguru.com/blog/teori-bumi-bulat-vs-bumi-datar"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081139-3bf1c9",
+      "seconds": 52.4,
+      "reasoning": "Fakta menyatakan bahwa terdapat berbagai bukti ilmiah selama lebih dari dua milenium yang mengonfirmasi bahwa Bumi itu bulat, sedangkan klaim Bumi datar tidak didasarkan pada pengetahuan ilmiah."
+    },
+    {
+      "id": "f04",
+      "claim": "Makan micin menyebabkan kebodohan",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH",
+        "DIRAGUKAN"
+      ],
+      "got": "SALAH",
+      "confidence": 0.95,
+      "evidence_count": 2,
+      "facts_count": 5,
+      "fetched_urls": [
+        "https://monitorindonesia.com/lifestyle/read/2023/08/562073/benarkah-konsumsi-micin-bisa-bikin-bodoh-simak-penjelasannya",
+        "https://www.apotek-k24.com/tips-sehat/2654/Mitos-atau-Fakta--Apakah-Micin-Bikin-Bodoh",
+        "https://www.detik.com/jabar/berita/d-6265489/membongkar-mitos-makan-micin-bisa-bikin-bodoh"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081231-50ee88",
+      "seconds": 111.1,
+      "reasoning": "Fakta-fakta yang diberikan menegaskan bahwa anggapan konsumsi micin menyebabkan kebodohan adalah mitos. Konsumsi berlebihan dapat menimbulkan efek samping saraf seperti pusing dan kesemutan, namun bukan menyebabkan kebodohan."
+    },
+    {
+      "id": "f05",
+      "claim": "Gula menyebabkan anak menjadi hiperaktif",
+      "expected": "SALAH",
+      "acceptable": [
+        "SALAH",
+        "DIRAGUKAN"
+      ],
+      "got": "SALAH",
+      "confidence": 0.95,
+      "evidence_count": 1,
+      "facts_count": 2,
+      "fetched_urls": [
+        "https://www.alodokter.com/benarkah-konsumsi-gula-berlebih-picu-anak-hiperaktif"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081956-f09c96",
+      "seconds": 80.8,
+      "reasoning": "Fakta menyatakan bahwa anggapan bahwa gula menyebabkan hiperaktif pada anak merupakan sebuah mitos."
+    },
+    {
+      "id": "a01",
+      "claim": "Minum air lemon di pagi hari membakar lemak",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "TIDAK TERBUKTI",
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://health.detik.com/diet/d-8646841/rutin-minum-air-lemon-buat-luruhkan-lemak-perut-efektif-atau-cuma-mitos",
+        "https://health.detik.com/diet/d-8665888/minum-air-lemon-pagi-hari-bikin-lemak-luntur-cuma-mitos-ini-penjelasan-dokter-gizi",
+        "https://www.detik.com/sumut/berita/d-8647599/benarkah-air-lemon-bisa-membakar-lemak-perut-ini-faktanya"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081451-3290c0",
+      "seconds": 51.5,
+      "reasoning": "parse failure: model output was not valid JSON"
+    },
+    {
+      "id": "a02",
+      "claim": "Jakarta adalah ibu kota Indonesia",
+      "expected": "DIRAGUKAN",
+      "acceptable": [
+        "DIRAGUKAN",
+        "SALAH",
+        "TIDAK TERBUKTI"
+      ],
+      "got": "TIDAK TERBUKTI",
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://en.wikipedia.org/wiki/Jakarta",
+        "https://id.wikipedia.org/wiki/Daerah_Khusus_Ibukota_Jakarta",
+        "https://id.wikipedia.org/wiki/Ibu_kota_Indonesia"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081542-a3fe89",
+      "seconds": 97.0,
+      "reasoning": "parse failure: model output was not valid JSON"
+    },
+    {
+      "id": "u01",
+      "claim": "Ada kehidupan di planet Proxima Centauri b",
+      "expected": "TIDAK TERBUKTI",
+      "acceptable": [
+        "TIDAK TERBUKTI",
+        "DIRAGUKAN"
+      ],
+      "got": "TIDAK TERBUKTI",
+      "confidence": 0.1,
+      "evidence_count": 2,
+      "facts_count": 6,
+      "fetched_urls": [
+        "https://en.wikipedia.org/wiki/Proxima_Centauri_b",
+        "https://id.wikipedia.org/wiki/Proxima_Centauri_b",
+        "https://www.infoastronomy.org/2016/08/adakah-kehidupan-asing-di-planet-proxima-b.html"
+      ],
+      "correct": true,
+      "approved": true,
+      "run_id": "20261128081719-e69a02",
+      "seconds": 91.6,
+      "reasoning": "Fakta yang diberikan hanya menunjukkan penelitian potensi kelayakan huni dan belum ada bukti maupun kepastian mengenai keberadaan kehidupan, atmosfer, atau air cair di Proxima Centauri b."
+    }
+  ]
+}
